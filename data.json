@@ -1,6 +1,21 @@
 {
-  "updated": "2026-11-30T07:40:03+00:00",
+  "updated": "2026-11-30T21:05:47+00:00",
   "items": [
+    {
+      "cat": "curiosidade",
+      "tagLabel": "Curiosidade",
+      "source": "news",
+      "videoType": null,
+      "channelId": null,
+      "outlier": false,
+      "date": "30/11/2026",
+      "publishedAt": "2026-11-30T15:10:51+00:00",
+      "headline": "GTA 6 chega ao macOS antes mesmo da versão oficial da Rockstar",
+      "desc": "Fonte: TudoCelular.com",
+      "signal": 4,
+      "hook": "Curiosidade rápida: 'GTA 6 chega ao macOS antes mesmo da versão oficial da Rockstar' — bom pra fechar um vídeo ou virar corte solto.",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdkxDTDB4VEJUS0szWU53ekRDVDZDTUZNTjZEZHNnMmJiUGxwQjRHWnFSaEotQ1ZqTF9PaU9fQk9WbWlDS1ZQR1RVSmZXX1JrV2NqTERDWVAtVWIwM1N6aUxVc0dyT0lWNS1yMlBQWHJ6WG85QVJCLWFSZGd2VnZvZGJJSVdwZEpwbXktempiUDQ?oc=5"
+    },
     {
       "cat": "curiosidade",
       "tagLabel": "Curiosidade",
@@ -135,21 +150,6 @@
       "signal": 4,
       "hook": "Abre direto com 'GTA 6: Data de embargo das análises é confirmada para a véspera do lançamento' e mostra a fonte na tela — bom gancho de atualização de linha do tempo.",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kT3JvaTVFVEZjZHNNWVZFUkdxSGswVG5qT1d3aWI1OGF3YkxUdHBvWkJ5NDVKTUFUd0l6YjVyLVMxcDZOV3E0ZW05OVRrVF9yb1hpUDdKMkdXTUI2MjNGRjlJM0FhUGp5RlhoLWxCVG53cmRvVVpN?oc=5"
-    },
-    {
-      "cat": "curiosidade",
-      "tagLabel": "Curiosidade",
-      "source": "news",
-      "videoType": null,
-      "channelId": null,
-      "outlier": false,
-      "date": "19/10/2026",
-      "publishedAt": "2026-10-19T15:38:25+00:00",
-      "headline": "GTA VI trará centenas de interiores exploráveis, confirma Rockstar",
-      "desc": "Fonte: O Vício",
-      "signal": 4,
-      "hook": "Curiosidade rápida: 'GTA VI trará centenas de interiores exploráveis, confirma Rockstar' — bom pra fechar um vídeo ou virar corte solto.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVlo4SUhXRXNkeExiaHRXNHhac04wd2tCNHYzZWhHM0tYMEZrU2xyNTViVGlCMFVIT0doMXpRV29wdm1SR29OXzl0bzV4WGdXbFB6NzNoWXo1azNldGNZUVBmTDZNdlFxTmdZSVlkeV9LLXlxaUlLRTFPWmdwczluRG5tQmgxRUNVSlJCUXliWE90Z9IBlwFBVV95cUxPX3NFQnB1cVF0RUVrX3lhdld0SVI3RXJOYXVRN1lpOXN4bHlLa1BqYUNyTFdzZU84Qk90UDFuYjdJNWFXdy1pY1FtWlgzenFMNWRTTkhNWHAzekZES1E2VURKcEJzb2dzX3ZWd3BsV2dIVjR0dHlScVg3clNhekZWMWhCdDdmUUtvc2xfb0JiQVNNd3hoVjU4?oc=5"
     },
     {
       "cat": "viral",
@@ -306,6 +306,21 @@
       "tagLabel": "Viral",
       "source": "youtube",
       "videoType": "curto",
+      "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+      "outlier": true,
+      "date": "29/11/2026",
+      "publishedAt": "2026-11-29T01:24:13+00:00",
+      "headline": "Jynxzi Breaks Down NickEh30&#39;s GTA 6 Playthrough! 💀😭",
+      "desc": "Jynxzi Breaks Down NickEh30's GTA 6 Playthrough! #jynxzi #jynxzifunnymoments #gta6 #nickeh30 #shorts.",
+      "signal": 5,
+      "hook": "Mostra o clipe/post que tá bombando ('Jynxzi Breaks Down NickEh30&#39;s GTA 6 Playthrough! 💀😭') e reage em cima — aproveita o algoritmo já aquecido.",
+      "url": "https://youtube.com/watch?v=KyrsKQAh2dE"
+    },
+    {
+      "cat": "viral",
+      "tagLabel": "Viral",
+      "source": "youtube",
+      "videoType": "curto",
       "channelId": "UCammppge66hxWDgCMsGlCsg",
       "outlier": true,
       "date": "28/11/2026",
@@ -435,21 +450,6 @@
       "signal": 5,
       "hook": "Mostra o clipe/post que tá bombando ('Flower In A Hurricane – GTA 6 | lyrics | aesthetic | WhatsApp Status | English songs | slowed') e reage em cima — aproveita o algoritmo já aquecido.",
       "url": "https://youtube.com/watch?v=slMd_WUO7Ew"
-    },
-    {
-      "cat": "viral",
-      "tagLabel": "Viral",
-      "source": "youtube",
-      "videoType": "curto",
-      "channelId": "UCOSEYoVXXVkJWRZheycq5WA",
-      "outlier": true,
-      "date": "25/11/2026",
-      "publishedAt": "2026-11-25T20:42:20+00:00",
-      "headline": "LUCIA Y LA MALA SUERTE EN GTA 6 #gta6",
-      "desc": "Vídeo em alta sobre GTA 6 (6725748 views).",
-      "signal": 5,
-      "hook": "Mostra o clipe/post que tá bombando ('LUCIA Y LA MALA SUERTE EN GTA 6 #gta6') e reage em cima — aproveita o algoritmo já aquecido.",
-      "url": "https://youtube.com/watch?v=6JyDxdQ0mEs"
     },
     {
       "cat": "lancamento",
@@ -766,6 +766,21 @@
       "tagLabel": "Viral",
       "source": "youtube",
       "videoType": "curto",
+      "channelId": "UCOSEYoVXXVkJWRZheycq5WA",
+      "outlier": true,
+      "date": "25/11/2026",
+      "publishedAt": "2026-11-25T20:42:20+00:00",
+      "headline": "LUCIA Y LA MALA SUERTE EN GTA 6 #gta6",
+      "desc": "Vídeo em alta sobre GTA 6 (6725748 views).",
+      "signal": 5,
+      "hook": "Mostra o clipe/post que tá bombando ('LUCIA Y LA MALA SUERTE EN GTA 6 #gta6') e reage em cima — aproveita o algoritmo já aquecido.",
+      "url": "https://youtube.com/watch?v=6JyDxdQ0mEs"
+    },
+    {
+      "cat": "viral",
+      "tagLabel": "Viral",
+      "source": "youtube",
+      "videoType": "curto",
       "channelId": "UCYqQsEz5eNdE0Fo3QVe7vnw",
       "outlier": true,
       "date": "25/11/2026",
@@ -880,21 +895,6 @@
       "signal": 5,
       "hook": "Mostra o clipe/post que tá bombando ('Ps5 tod diya😭| Gta 6 gameplay | kanjoos dad | #chetanmonga #comedy #shorts') e reage em cima — aproveita o algoritmo já aquecido.",
       "url": "https://youtube.com/watch?v=0m13sHrPARw"
-    },
-    {
-      "cat": "viral",
-      "tagLabel": "Viral",
-      "source": "youtube",
-      "videoType": "curto",
-      "channelId": "UCKThXzHZ351-auVmUFWT36Q",
-      "outlier": true,
-      "date": "25/11/2026",
-      "publishedAt": "2026-11-25T14:18:43+00:00",
-      "headline": "This is why GTA 6 sold 45 million copies 😂",
-      "desc": "gta6 #grandtheftauto #gameplay #epic #funny #gta #jason #lucia #shorts #shortsfeed #viral Jason and Lucia have always known ...",
-      "signal": 5,
-      "hook": "Mostra o clipe/post que tá bombando ('This is why GTA 6 sold 45 million copies 😂') e reage em cima — aproveita o algoritmo já aquecido.",
-      "url": "https://youtube.com/watch?v=ihyWgz-j3Q8"
     }
   ]
 }
