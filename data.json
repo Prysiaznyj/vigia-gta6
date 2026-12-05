@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:37:38+00:00",
+  "updated": "2026-12-05T07:10:01+00:00",
   "items": [
     {
       "cat": "curiosidade",
@@ -306,6 +306,21 @@
       "tagLabel": "Viral",
       "source": "youtube",
       "videoType": "curto",
+      "channelId": "UC-m3-82mlHuRWR0yoXnZlcg",
+      "outlier": true,
+      "date": "02/12/2026",
+      "publishedAt": "2026-12-02T12:25:11+00:00",
+      "headline": "GTA 6 vs RDR2 | Cloth Physics Comparison",
+      "desc": "I tested how laundry moves on a clothesline in RDR2 and GTA 6. Which game has more realistic cloth physics? #gta6 #rdr2 ...",
+      "signal": 5,
+      "hook": "Mostra o clipe/post que tá bombando ('GTA 6 vs RDR2 | Cloth Physics Comparison') e reage em cima — aproveita o algoritmo já aquecido.",
+      "url": "https://youtube.com/watch?v=uws0pHZYrsc"
+    },
+    {
+      "cat": "viral",
+      "tagLabel": "Viral",
+      "source": "youtube",
+      "videoType": "curto",
       "channelId": "UCVLuRIYwDR_gRv4YrKWIifQ",
       "outlier": true,
       "date": "03/12/2026",
@@ -435,21 +450,6 @@
       "signal": 5,
       "hook": "Mostra o clipe/post que tá bombando ('What Happens If You Crouch in a Pool in GTA 6?') e reage em cima — aproveita o algoritmo já aquecido.",
       "url": "https://youtube.com/watch?v=woIDhjsv4NM"
-    },
-    {
-      "cat": "viral",
-      "tagLabel": "Viral",
-      "source": "youtube",
-      "videoType": "curto",
-      "channelId": "UCIBJUVtzaxaHhx6RtvdKJ2A",
-      "outlier": true,
-      "date": "30/11/2026",
-      "publishedAt": "2026-11-30T03:57:21+00:00",
-      "headline": "Turning Barbie into Lucia (GTA 6)",
-      "desc": "Turning Barbie into Lucia from GTA 6! There's no GTA 6 Barbie, so I made my own Lucia Barbie! I customized her with beauty ...",
-      "signal": 5,
-      "hook": "Mostra o clipe/post que tá bombando ('Turning Barbie into Lucia (GTA 6)') e reage em cima — aproveita o algoritmo já aquecido.",
-      "url": "https://youtube.com/watch?v=2dRHKFFsXtc"
     },
     {
       "cat": "vendas",
@@ -766,6 +766,21 @@
       "tagLabel": "Viral",
       "source": "youtube",
       "videoType": "curto",
+      "channelId": "UCIBJUVtzaxaHhx6RtvdKJ2A",
+      "outlier": true,
+      "date": "30/11/2026",
+      "publishedAt": "2026-11-30T03:57:21+00:00",
+      "headline": "Turning Barbie into Lucia (GTA 6)",
+      "desc": "Turning Barbie into Lucia from GTA 6! There's no GTA 6 Barbie, so I made my own Lucia Barbie! I customized her with beauty ...",
+      "signal": 5,
+      "hook": "Mostra o clipe/post que tá bombando ('Turning Barbie into Lucia (GTA 6)') e reage em cima — aproveita o algoritmo já aquecido.",
+      "url": "https://youtube.com/watch?v=2dRHKFFsXtc"
+    },
+    {
+      "cat": "viral",
+      "tagLabel": "Viral",
+      "source": "youtube",
+      "videoType": "curto",
       "channelId": "UCkcrQo2Ddfz2pbQl1_StDZA",
       "outlier": true,
       "date": "30/11/2026",
@@ -880,21 +895,6 @@
       "signal": 5,
       "hook": "Mostra o clipe/post que tá bombando ('será posible escapar del npc inmortal en #gta6') e reage em cima — aproveita o algoritmo já aquecido.",
       "url": "https://youtube.com/watch?v=KeXPcLUHyng"
-    },
-    {
-      "cat": "viral",
-      "tagLabel": "Viral",
-      "source": "youtube",
-      "videoType": "curto",
-      "channelId": "UCSxRn0UYDqdTZXBkaoe8Zbg",
-      "outlier": true,
-      "date": "28/11/2026",
-      "publishedAt": "2026-11-28T19:42:21+00:00",
-      "headline": "This is Why GTA 6 Sold 50 Million Copies in Just 7 Days",
-      "desc": "GTA 6 gameplay GTA 6 - This is Why GTA 6 Sold 50 Million Copies in Just 7 Days #gta6 #gtavi #grandtheftauto6 ...",
-      "signal": 5,
-      "hook": "Mostra o clipe/post que tá bombando ('This is Why GTA 6 Sold 50 Million Copies in Just 7 Days') e reage em cima — aproveita o algoritmo já aquecido.",
-      "url": "https://youtube.com/watch?v=LFN-GGt4CNw"
     }
   ]
 }
