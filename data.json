@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:59:59+00:00",
+  "updated": "2026-12-19T19:41:16+00:00",
   "items": [
     {
       "cat": "curiosidade",
@@ -306,6 +306,21 @@
       "tagLabel": "Viral",
       "source": "youtube",
       "videoType": "curto",
+      "channelId": "UC1bwliGvJogr7cWK0nT2Eag",
+      "outlier": true,
+      "date": "29/11/2026",
+      "publishedAt": "2026-11-29T03:35:45+00:00",
+      "headline": "GTA 6 Gameplay Walkthrough FULL GAME [4K PS5 PRO] - No Commentary",
+      "desc": "Grand Theft Auto 6 Walkthrough Part 1 and until the last part will include the full GTA 6 Gameplay on PS5 Pro. This GTA 6 ...",
+      "signal": 5,
+      "hook": "Mostra o clipe/post que tá bombando ('GTA 6 Gameplay Walkthrough FULL GAME [4K PS5 PRO] - No Commentary') e reage em cima — aproveita o algoritmo já aquecido.",
+      "url": "https://youtube.com/watch?v=0XRBBLuuFB4"
+    },
+    {
+      "cat": "viral",
+      "tagLabel": "Viral",
+      "source": "youtube",
+      "videoType": "curto",
       "channelId": "UCuxjNvOp6tZKrnD0unnwmzQ",
       "outlier": true,
       "date": "18/12/2026",
@@ -435,21 +450,6 @@
       "signal": 5,
       "hook": "Mostra o clipe/post que tá bombando ('not today grandma! 🤙 #gta6') e reage em cima — aproveita o algoritmo já aquecido.",
       "url": "https://youtube.com/watch?v=mB86DJwBozQ"
-    },
-    {
-      "cat": "viral",
-      "tagLabel": "Viral",
-      "source": "youtube",
-      "videoType": "curto",
-      "channelId": "UClkL90zfaw4QlX0X38HSSCA",
-      "outlier": true,
-      "date": "16/12/2026",
-      "publishedAt": "2026-12-16T22:42:22+00:00",
-      "headline": "New PERFECT Bank Robbery Guide (Pro Stealth) 🤯👀 | GTA 6",
-      "desc": "New PERFECT Bank Robbery Guide (Pro Stealth) | GTA 6 . #gta6 #gta #grandtheftauto.",
-      "signal": 5,
-      "hook": "Mostra o clipe/post que tá bombando ('New PERFECT Bank Robbery Guide (Pro Stealth) 🤯👀 | GTA 6') e reage em cima — aproveita o algoritmo já aquecido.",
-      "url": "https://youtube.com/watch?v=zJpcNDwAQqI"
     },
     {
       "cat": "vendas",
@@ -796,6 +796,21 @@
       "tagLabel": "Viral",
       "source": "youtube",
       "videoType": "curto",
+      "channelId": "UClkL90zfaw4QlX0X38HSSCA",
+      "outlier": true,
+      "date": "16/12/2026",
+      "publishedAt": "2026-12-16T22:42:22+00:00",
+      "headline": "New PERFECT Bank Robbery Guide (Pro Stealth) 🤯👀 | GTA 6",
+      "desc": "New PERFECT Bank Robbery Guide (Pro Stealth) | GTA 6 . #gta6 #gta #grandtheftauto.",
+      "signal": 5,
+      "hook": "Mostra o clipe/post que tá bombando ('New PERFECT Bank Robbery Guide (Pro Stealth) 🤯👀 | GTA 6') e reage em cima — aproveita o algoritmo já aquecido.",
+      "url": "https://youtube.com/watch?v=zJpcNDwAQqI"
+    },
+    {
+      "cat": "viral",
+      "tagLabel": "Viral",
+      "source": "youtube",
+      "videoType": "curto",
       "channelId": "UCvHuE5zkRGhpqkBejUDwDmg",
       "outlier": true,
       "date": "16/12/2026",
@@ -880,21 +895,6 @@
       "signal": 5,
       "hook": "Mostra o clipe/post que tá bombando ('THE BEST DAYS OF OUR LIVES 🔥☠️ | GTA 6 Edit | HYMN FOR THE WEEKEND #edit #shorts') e reage em cima — aproveita o algoritmo já aquecido.",
       "url": "https://youtube.com/watch?v=R1o6fGbYFEA"
-    },
-    {
-      "cat": "viral",
-      "tagLabel": "Viral",
-      "source": "youtube",
-      "videoType": "curto",
-      "channelId": "UCbBDqBBMTQtbAn79zzwammQ",
-      "outlier": true,
-      "date": "15/12/2026",
-      "publishedAt": "2026-12-15T09:30:39+00:00",
-      "headline": "😱Gangnam style👅 Trend 🤪 | VICE CITY | GTA 6 GAMEPLAY#shorts#viral",
-      "desc": "Vídeo em alta sobre GTA 6 (6174557 views).",
-      "signal": 5,
-      "hook": "Mostra o clipe/post que tá bombando ('😱Gangnam style👅 Trend 🤪 | VICE CITY | GTA 6 GAMEPLAY#shorts#viral') e reage em cima — aproveita o algoritmo já aquecido.",
-      "url": "https://youtube.com/watch?v=6fGt6-qrfMU"
     }
   ]
 }
