@@ -555,9 +555,9 @@
     "calculadoEm": "2026-08-26T13:04:12+00:00"
   },
   "UCp1WLdyf-HyM5umAkVyWtIw": {
-    "medianViews": 2765011,
+    "medianViews": 3891930,
     "amostra": 15,
-    "calculadoEm": "2026-12-29T02:51:53+00:00"
+    "calculadoEm": "2026-12-30T05:50:29+00:00"
   },
   "UCA5RGaQc-a8tIX_AqTTmWdw": {
     "medianViews": 74614,
@@ -2070,9 +2070,9 @@
     "calculadoEm": "2026-11-05T21:52:22+00:00"
   },
   "UCI1-J45WXprOQQ_m9pmfW9A": {
-    "medianViews": 45787,
+    "medianViews": 14463,
     "amostra": 15,
-    "calculadoEm": "2026-11-21T12:21:40+00:00"
+    "calculadoEm": "2026-12-30T05:50:41+00:00"
   },
   "UCxgAuX3XZROujMmGphN_scA": {
     "medianViews": 2531194,
@@ -2175,9 +2175,9 @@
     "calculadoEm": "2026-11-13T12:01:21+00:00"
   },
   "UCCtRBnIbKSe7TI2ipCVNRfA": {
-    "medianViews": 379546,
+    "medianViews": 1035241,
     "amostra": 15,
-    "calculadoEm": "2026-12-29T02:51:51+00:00"
+    "calculadoEm": "2026-12-30T05:50:28+00:00"
   },
   "UCGjDdKgCdE1EpsSl5CjIzqA": {
     "medianViews": 136520,
@@ -2545,9 +2545,9 @@
     "calculadoEm": "2026-11-27T00:27:56+00:00"
   },
   "UCoIiiHof6BJ85PLuLkuxuhw": {
-    "medianViews": 1555093,
+    "medianViews": 1689849,
     "amostra": 15,
-    "calculadoEm": "2026-12-29T02:51:51+00:00"
+    "calculadoEm": "2026-12-30T05:50:42+00:00"
   },
   "UC5mjSCf-5voLVpqscTl4dbg": {
     "medianViews": 372769,
@@ -3585,24 +3585,24 @@
     "calculadoEm": "2026-12-29T22:06:13+00:00"
   },
   "UC8WhqhHX4dW81NsIUcp-KOg": {
-    "medianViews": 33854,
+    "medianViews": 49704,
     "amostra": 15,
-    "calculadoEm": "2026-12-29T02:51:51+00:00"
+    "calculadoEm": "2026-12-30T05:50:28+00:00"
   },
   "UCSUV-9GGbmqeAnMdV78K_3A": {
-    "medianViews": 40497,
+    "medianViews": 41075,
     "amostra": 15,
-    "calculadoEm": "2026-12-29T02:51:52+00:00"
+    "calculadoEm": "2026-12-30T05:50:28+00:00"
   },
   "UCFcyW8mb11JCnCib6rvokXw": {
-    "medianViews": 11058,
+    "medianViews": 11879,
     "amostra": 15,
-    "calculadoEm": "2026-12-29T02:51:52+00:00"
+    "calculadoEm": "2026-12-30T05:50:29+00:00"
   },
   "UCv_i6FjKKIHuFrRndQw0ojQ": {
-    "medianViews": 223744,
+    "medianViews": 558890,
     "amostra": 5,
-    "calculadoEm": "2026-12-29T02:51:53+00:00"
+    "calculadoEm": "2026-12-30T05:50:29+00:00"
   },
   "UCyRC25lX3AoghyOx6sqo_Dw": {
     "medianViews": 19015,
@@ -3648,5 +3648,40 @@
     "medianViews": 57264,
     "amostra": 15,
     "calculadoEm": "2026-12-29T22:06:26+00:00"
+  },
+  "UCtzWBnhpJPXKPjXQSEBW4hA": {
+    "medianViews": 25128,
+    "amostra": 15,
+    "calculadoEm": "2026-12-30T05:50:39+00:00"
+  },
+  "UC8X_CU0xWSNOxH-q9WrDQRQ": {
+    "medianViews": 51357,
+    "amostra": 15,
+    "calculadoEm": "2026-12-30T05:50:39+00:00"
+  },
+  "UCoFxU7v0xVzmWFmhE_SDF8Q": {
+    "medianViews": 28373,
+    "amostra": 15,
+    "calculadoEm": "2026-12-30T05:50:40+00:00"
+  },
+  "UC9q7SVpXWT-ARQQreqyqRug": {
+    "medianViews": 97703,
+    "amostra": 15,
+    "calculadoEm": "2026-12-30T05:50:41+00:00"
+  },
+  "UCPgaR6E8Oz7LLW1um06dw6Q": {
+    "medianViews": 32866,
+    "amostra": 15,
+    "calculadoEm": "2026-12-30T05:50:41+00:00"
+  },
+  "UCx-Mh2SyaJZqWkZBegFC_JQ": {
+    "medianViews": 850,
+    "amostra": 15,
+    "calculadoEm": "2026-12-30T05:50:42+00:00"
+  },
+  "UCgvqvBoSHB1ctlyyhoHrGwQ": {
+    "medianViews": 315801,
+    "amostra": 15,
+    "calculadoEm": "2026-12-30T05:50:42+00:00"
   }
 }
