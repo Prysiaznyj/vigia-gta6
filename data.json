@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:04:05+00:00",
+  "updated": "2027-01-02T05:43:20+00:00",
   "items": [
     {
       "cat": "curiosidade",
@@ -306,6 +306,21 @@
       "tagLabel": "Viral",
       "source": "youtube",
       "videoType": "curto",
+      "channelId": "UCIf4_7v6ybWCpBI5-r_sWIw",
+      "outlier": true,
+      "date": "30/12/2026",
+      "publishedAt": "2026-12-30T17:56:08+00:00",
+      "headline": "Ele tentou viajar de avião SEM PASSAGEM no GTA 6 #shorts",
+      "desc": "No GTA 6, um jogador tentou viajar de avião como um passageiro normal: sem passagem, sem arma e sem roubar o avião.",
+      "signal": 5,
+      "hook": "Mostra o clipe/post que tá bombando ('Ele tentou viajar de avião SEM PASSAGEM no GTA 6 #shorts') e reage em cima — aproveita o algoritmo já aquecido.",
+      "url": "https://youtube.com/watch?v=xYqu_7WAY9w"
+    },
+    {
+      "cat": "viral",
+      "tagLabel": "Viral",
+      "source": "youtube",
+      "videoType": "curto",
       "channelId": "UCQ2paX4UaKtjy2LT-XnaVgg",
       "outlier": true,
       "date": "31/12/2026",
@@ -435,21 +450,6 @@
       "signal": 5,
       "hook": "Mostra o clipe/post que tá bombando ('a dinâmica de Jason e Lucia #gta6 #games #viral') e reage em cima — aproveita o algoritmo já aquecido.",
       "url": "https://youtube.com/watch?v=h3q_gyHP40A"
-    },
-    {
-      "cat": "viral",
-      "tagLabel": "Viral",
-      "source": "youtube",
-      "videoType": "curto",
-      "channelId": "UCHk_d5rRpoBAWsq7s2Uwk0w",
-      "outlier": true,
-      "date": "30/12/2026",
-      "publishedAt": "2026-12-30T11:00:12+00:00",
-      "headline": "Do you know this feeling? #gta  #gta6  #shorts",
-      "desc": "Like this video      Sichuankid insists on creating original and interesting videos and updates wonderful videos every ...",
-      "signal": 5,
-      "hook": "Mostra o clipe/post que tá bombando ('Do you know this feeling? #gta  #gta6  #shorts') e reage em cima — aproveita o algoritmo já aquecido.",
-      "url": "https://youtube.com/watch?v=VzYbXndAb4A"
     },
     {
       "cat": "vendas",
@@ -781,6 +781,21 @@
       "tagLabel": "Viral",
       "source": "youtube",
       "videoType": "curto",
+      "channelId": "UCHk_d5rRpoBAWsq7s2Uwk0w",
+      "outlier": true,
+      "date": "30/12/2026",
+      "publishedAt": "2026-12-30T11:00:12+00:00",
+      "headline": "Do you know this feeling? #gta  #gta6  #shorts",
+      "desc": "Like this video      Sichuankid insists on creating original and interesting videos and updates wonderful videos every ...",
+      "signal": 5,
+      "hook": "Mostra o clipe/post que tá bombando ('Do you know this feeling? #gta  #gta6  #shorts') e reage em cima — aproveita o algoritmo já aquecido.",
+      "url": "https://youtube.com/watch?v=VzYbXndAb4A"
+    },
+    {
+      "cat": "viral",
+      "tagLabel": "Viral",
+      "source": "youtube",
+      "videoType": "curto",
       "channelId": "UCgifaXh9-ishRLLPOruy0ww",
       "outlier": true,
       "date": "30/12/2026",
@@ -880,21 +895,6 @@
       "signal": 5,
       "hook": "Mostra o clipe/post que tá bombando ('&quot;13 Years Of Memories Comes To An End&quot; | Gta 6 Edit | Love Me Not (Slowed)') e reage em cima — aproveita o algoritmo já aquecido.",
       "url": "https://youtube.com/watch?v=TwNH5Vu5kuM"
-    },
-    {
-      "cat": "viral",
-      "tagLabel": "Viral",
-      "source": "youtube",
-      "videoType": "curto",
-      "channelId": "UCZ4eQABp6cIicOV2dHg8tvw",
-      "outlier": true,
-      "date": "29/12/2026",
-      "publishedAt": "2026-12-29T06:53:26+00:00",
-      "headline": "Boom Club Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral #relatable #bts",
-      "desc": "Boom Clap Song Trend is taking over VICE CITY! Watch this crazy GTA 6 Gameplay featuring the viral Boom Clap music trend.",
-      "signal": 5,
-      "hook": "Mostra o clipe/post que tá bombando ('Boom Club Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral #relatable #bts') e reage em cima — aproveita o algoritmo já aquecido.",
-      "url": "https://youtube.com/watch?v=djEg6Bgd4gg"
     }
   ]
 }
